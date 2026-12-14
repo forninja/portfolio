@@ -3,177 +3,557 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Axell Bravie Jesimiel — Creative Portfolio 2026</title>
-<meta name="description" content="Portfolio of Axell Bravie Jesimiel, Information Systems student at BINUS University: data dashboards, app design and web projects.">
-<meta property="og:title" content="Axell Bravie Jesimiel — Creative Portfolio 2026">
-<meta property="og:description" content="Portfolio of Axell Bravie Jesimiel, Information Systems student at BINUS University: data dashboards, app design and web projects.">
+<title>Axell Bravie Jesimiel — Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an Information Systems student, in a blue and white design with smooth scroll animations. It covers an introduction, five capabilities in an accordion, four projects with screenshots (a travel dashboard, a mental health app design, a ticketing site and an Excel sales model), a career timeline, education and contact links. Also known as a CV site or a data and design portfolio.">
+<meta name="description" content="Axell Bravie Jesimiel — Information Systems student at BINUS University. Business intelligence dashboards, UI/UX design and small web products.">
+<meta property="og:title" content="Axell Bravie Jesimiel — Portfolio">
+<meta property="og:description" content="Business intelligence dashboards, UI/UX design and small web products.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/profile.jpg">
+<meta property="og:image" content="assets/img/profile-card.jpg">
 <meta name="theme-color" content="#1d4ed8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='900' fill='white' text-anchor='middle'%3EAB%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='43' font-size='28' font-family='Helvetica,Arial' font-weight='bold' fill='white' text-anchor='middle'%3EAB%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<div class="wrap">
-  <nav aria-label="Main">
-    <a class="brand" href="#top">Axell Bravie Jesimiel</a>
-    <div><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#uber">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="side-quest.html">My Side Quest</a></div>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero" id="top">
-    <h1>Creative<br>Portfolio</h1>
-    <div class="hero-row">
-      <div class="meta">
-        <div class="pills"><span class="pill year">2026</span><span class="pill name">Axell Bravie Jesimiel</span></div>
-        <p>Information Systems student at BINUS University: data, design and code, plus a side quest or two.</p>
+<header class="bar">
+  <div class="shell">
+    <a class="mark" href="#top"><i>AB</i> Axell Bravie Jesimiel</a>
+    <nav class="menu" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#work">Work</a>
+      <a href="#path">Path</a>
+      <a href="side-quest.html">Side quest</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="sheet" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<nav class="sheet" id="sheet" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#capabilities">Capabilities</a>
+  <a href="#work">Work</a>
+  <a href="#path">Path</a>
+  <a href="side-quest.html">Side quest</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="shell">
+      <div class="hero-grid">
+        <div>
+          <p class="kicker"><s></s><b>Information Systems</b> at BINUS University</p>
+          <h1>
+            <span class="line"><span>Axell</span></span>
+            <span class="line"><span>Bravie</span></span>
+            <span class="line"><span>Jesimiel</span></span>
+          </h1>
+          <p class="hero-sub">The goal is the process, not always the result.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#work">See the work</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <span class="plate" aria-hidden="true"></span>
+          <figure><img src="assets/img/profile.png" alt="Portrait of Axell Bravie Jesimiel" width="906" height="1054"></figure>
+        </div>
       </div>
-      <div class="photo" aria-label="Photo of Axell Bravie Jesimiel"><img src="assets/profile.jpg" alt="Axell Bravie Jesimiel"></div>
-    </div>
-    <div class="rule"></div>
-  </header>
 
-  <section class="project" id="about">
-    <div class="head"><h2>About</h2><div>
-      <p>Information Systems student at BINUS University with foundational skills in Python, MySQL, Excel, Power BI and Figma-based UI/UX design. Driven by product development and data analytics, I combine user research insights with data-driven problem solving to build practical digital solutions.</p>
-      <p style="margin-top:12px">Collaborative and adaptable, I like contributing technical and analytical skills to high-impact projects.</p>
-      <div class="tags"><span>Product development</span><span>Data analytics</span><span>Collaborative</span><span>Adaptable</span></div></div></div>
-    <div class="facts">
-      <div class="fact"><small>University</small><b>BINUS University</b></div>
-      <div class="fact"><small>Degree</small><b>Bachelor of Information System</b></div>
-      <div class="fact"><small>GPA</small><b>3.85</b></div>
-      <div class="fact"><small>Specialization</small><b>Business Intelligence</b></div>
-    </div>
-  </section>
-
-  <section class="project" id="education">
-    <div class="head"><h2>Education</h2><div><p>Studies, certifications and awards.</p></div></div>
-<div class="tl-item"><div class="tl-date">Sep 2024 – Present</div><div><h3>Bachelor of Information System · GPA 3.85</h3><p class="tl-org">BINUS University · Tangerang</p><ul><li>Specializing in Business Intelligence.</li><li>Active student with critical thinking skills.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Jul 2021 – Jun 2024</div><div><h3>Science Graduate</h3><p class="tl-org">Dian Harapan Daan Mogot Senior High School · Jakarta</p><ul><li>Student Council senior member, managing projects for school events.</li><li>First place in three consecutive regional band competitions.</li></ul></div></div>
-    <h3 class="sub">Certifications &amp; Awards</h3>
-    <div class="certs">
-      <div class="cert"><b>Applied Database Systems using Oracle AI Database</b><span>Oracle Academy · Jun 2026</span></div>
-      <div class="cert"><b>Freshmen Leader, First Year Program Binusian 2029</b><span>BINUS University · Feb 2026</span></div>
-      <div class="cert"><b>DIG IN Business Case Competition Participation</b><span>HIMSISFO · Dec 2025</span></div>
-      <div class="cert"><b>Wisuda 71 Performer</b><span>Bersama Dalam Musik · May 2025</span></div>
-      <div class="cert"><b>Azure AI Basic Fundamentals</b><span>GreatNusa x ElevAIte · Apr 2025</span></div>
-    </div>
-  </section>
-
-  <section class="project" id="skills">
-    <div class="head"><h2>What I can do</h2><div><p>Five things I can do, each backed by something in this portfolio, plus the tools I use.</p></div></div>
-    <div class="abilities">
-      <div class="ability" style="--c:#1d4ed8"><span class="num">01</span><h3>Data &amp; Business Intelligence</h3><p>Turning raw data into dashboards and decisions with Python, MySQL, Excel and Power BI.</p><a class="ph" href="#uber">See: Uber Dataset Dashboard</a></div>
-      <div class="ability" style="--c:#6d4fe0"><span class="num">02</span><h3>UI/UX Design</h3><p>Mobile and web interfaces in Figma, from user flows to prototypes, grounded in user research.</p><a class="ph" href="#huddle">See: Huddle</a></div>
-      <div class="ability" style="--c:#0e7490"><span class="num">03</span><h3>Web Development</h3><p>HTML/CSS, JavaScript, PHP and Laravel, backed by MySQL, SQL Server and Oracle APEX.</p><a class="ph" href="#tiketin">See: Tiketin</a></div>
-      <div class="ability" style="--c:#3b4fd8"><span class="num">04</span><h3>Leadership</h3><p>Regional President at BDM Alam Sutera, and a Freshmen Leader who ran sessions for 60+ freshmen.</p><a class="ph" href="#experience">See: Experience</a></div>
-      <div class="ability" style="--c:#0b1f44"><span class="num">05</span><h3>Drums &amp; Percussion</h3><p>Live performer at BINUS graduation ceremonies, and first place in three regional band competitions.</p><a class="ph" href="side-quest.html">See: My Side Quest</a></div>
-    </div>
-    <div class="groups">
-      <div class="group"><h3>Programming Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">JavaScript</span></div></div>
-      <div class="group"><h3>Frameworks &amp; Tools</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">HTML/CSS</span><span class="chip">Microsoft Excel</span><span class="chip">Power BI</span><span class="chip">Oracle APEX</span><span class="chip">Laravel</span><span class="chip">SQL Server Management Studio</span><span class="chip">Visual Studio</span></div></div>
-      <div class="group"><h3>Design</h3><div class="chips"><span class="chip">Figma</span><span class="chip">Canva</span></div></div>
-      <div class="group"><h3>Leadership &amp; Management</h3><div class="chips"><span class="chip">Team Leadership</span><span class="chip">Task Delegation</span><span class="chip">Scrum Master</span><span class="chip">Project Management</span><span class="chip">Strategic Planning</span><span class="chip">Well-disciplined</span></div></div>
-      <div class="group"><h3>Languages</h3><div class="chips"><span class="chip">Indonesian · Native</span><span class="chip">English · Intermediate</span></div></div>
-    </div>
-  </section>
-
-  <section class="project" id="uber">
-    <div class="head"><h2>Uber Dataset<br>Dashboard</h2><div>
-      <p>An interactive dashboard that analyses corporate travel from the Uber dataset: trip volume, distance, duration and purpose, filterable by category and quarter.</p>
-      <div class="tags"><span>Data visualization</span><span>Dashboard</span><span>Business Intelligence</span></div></div></div>
-    <div class="kpis"><div class="kpi"><b>1,224</b><small>Trips</small></div><div class="kpi"><b>9,084</b><small>Miles</small></div><div class="kpi"><b>18</b><small>Avg. minutes</small></div><div class="kpi"><b>Oct</b><small>Peak month</small></div></div>
-    <ul class="insights">
-      <li>Mileage trend: distance stays steady through the year, then spikes in October and dips in November.</li>
-      <li>Trip purpose: the largest group is uncategorized, followed by meetings, meals and entertainment, errands and customer visits.</li>
-      <li>Distance vs time: longer trips take longer, with a clear positive link between the two.</li>
-      <li>User mix: nearly all trips are business, with a small share of personal rides.</li>
-    </ul>
-    <div class="gallery">
-      <img src="assets/uber-1.png" alt="Uber dataset dashboard: key figures, mileage trend and trip purpose" loading="lazy">
-      <img src="assets/uber-2.png" alt="Uber dataset dashboard: distance vs time and user mix" loading="lazy">
-    </div>
-  </section>
-
-  <section class="project" id="huddle">
-    <div class="head"><h2>Huddle</h2><div>
-      <p>A mobile app concept for mental well-being: a safe space to share feelings, join supportive communities, write journals and track your mood. It starts with a warm onboarding, then a quick mood check-in that shapes what the user sees next.</p>
-      <div class="tags"><span>UI/UX design</span><span>Mobile app</span><span>Figma</span></div></div></div>
-    <ul class="insights">
-      <li>Share feelings and mood, with reactions hidden so support feels authentic, not performative.</li>
-      <li>Join communities and chat, with a support team on hand.</li>
-      <li>Journal prompts and a mood history to reflect on over time.</li>
-      <li>Built-in anti-doomscroll nudges, guided breathing and smart community matching.</li>
-    </ul>
-    <div class="gallery">
-      <img src="assets/huddle-1.png" alt="Huddle splash screen and onboarding" loading="lazy">
-      <img src="assets/huddle-2.png" alt="Huddle mood check-in, home feed and communities" loading="lazy">
-      <img src="assets/huddle-3.png" alt="Huddle community chat, sharing feelings and support messages" loading="lazy">
-      <img src="assets/huddle-4.png" alt="Huddle profile, anti-doomscroll nudge, breathing exercise and smart matching" loading="lazy">
-    </div>
-  </section>
-
-  <section class="project" id="tiketin">
-    <div class="head"><h2>Tiketin</h2><div>
-      <p>A concert ticketing website made for the Datmod Lab. Visitors browse upcoming concerts with clear status labels, check out with QRIS, GoPay, OVO or BCA, and get tickets they can download.</p>
-      <div class="tags"><span>Web app</span><span>Datmod Lab</span></div></div></div>
-    <ul class="insights">
-      <li>Choose event: concert cards show status such as Ends in 3 days or Sold out.</li>
-      <li>Checkout: review the event and price, then pick a payment method.</li>
-      <li>Get ticket: see every ticket, the total and a download button for each.</li>
-    </ul>
-    <div class="gallery">
-      <img src="assets/tiketin-1.png" alt="Tiketin home page with upcoming concerts" loading="lazy">
-      <div class="gallery two">
-        <img src="assets/tiketin-2.png" alt="Tiketin checkout page" loading="lazy">
-        <img src="assets/tiketin-3.png" alt="Tiketin ticket page" loading="lazy">
+      <div class="ticker">
+        <div><b><span data-count="3.85" data-dp="2">3.85</span></b><span>Grade point average</span></div>
+        <div><b><span data-count="4">4</span></b><span>Projects in this portfolio</span></div>
+        <div><b><span data-count="60" data-post="+">60+</span></b><span>Freshmen mentored</span></div>
+        <div><b><span data-count="3">3</span></b><span>Band competitions won</span></div>
       </div>
     </div>
   </section>
 
-  <section class="project" id="grocery">
-    <div class="head"><h2>Grocery Sales<br>Data Modelling</h2><div>
-      <p>A data modelling project built in Excel. A product table (name, price, category, class and shelf life) is combined with sales records and summarized with PivotTables and charts to compare revenue by category and track sales month by month.</p>
-      <div class="tags"><span>Data modelling</span><span>Excel</span><span>PivotTable</span></div></div></div>
-    <div class="kpis"><div class="kpi"><b>197,984</b><small>Sales records</small></div><div class="kpi"><b>11</b><small>Categories</small></div><div class="kpi"><b>Rp1.19T</b><small>Revenue</small></div><div class="kpi"><b>Jan–May</b><small>Months</small></div></div>
-    <ul class="insights">
-      <li>Confections earn the most revenue (about Rp155 billion), followed by Meat (about Rp137 billion).</li>
-      <li>Grain and Shell fish are the lowest earners, each at about Rp82 billion.</li>
-      <li>Sales volume holds steady from January to April at roughly 43,000 to 48,000 records a month, then drops sharply in May.</li>
-      <li>Average income per sale sits around Rp6 million, highest for Snails.</li>
-    </ul>
-    <div class="gallery">
-      <img src="assets/grocery-dashboard.png" alt="Grocery sales PivotTables and charts in Excel" loading="lazy">
-      <img src="assets/grocery-data.png" alt="Grocery product data table" loading="lazy">
+  <!-- ===================== ABOUT ===================== -->
+  <section class="band" id="about">
+    <div class="shell">
+      <div class="head reveal">
+        <div>
+          <p class="tag">About</p>
+          <h2>Research first,<br>then the numbers.</h2>
+        </div>
+        <p>I like the part of a problem where messy input becomes something a person can act on, whether that is a pivot table, a mood check-in screen or a checkout flow.</p>
+      </div>
+
+      <div class="about">
+        <div class="reveal">
+          <p class="lede">I study Information Systems at BINUS University, specializing in business intelligence, with working knowledge of Python, MySQL, Excel, Power BI and Figma.</p>
+          <p>My projects usually start with user research and end in a chart or a screen. Outside class I lead a music community at Alam Sutera, mentor first-year students, and run when I need to think.</p>
+        </div>
+        <div class="facts reveal" data-stagger>
+          <div class="fact"><span>University</span><b>BINUS University</b></div>
+          <div class="fact"><span>Degree</span><b>Bachelor of Information System</b></div>
+          <div class="fact"><span>Specialization</span><b>Business Intelligence</b></div>
+          <div class="fact"><span>Based in</span><b>Tangerang, Indonesia</b></div>
+          <div class="fact"><span>Languages</span><b>Indonesian, English</b></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="project" id="experience">
-    <div class="head"><h2>Experience</h2><div><p>Leadership and organization experience.</p></div></div>
-<div class="tl-item"><div class="tl-date">Nov 2025 – Present</div><div><h3>Regional President, Alam Sutera</h3><p class="tl-org">Bersama Dalam Musik (BDM) · Jakarta</p><ul><li>Leads BDM Alam Sutera members and activists to be proactive at weekly practice.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Oct 2026</div><div><h3>Speaker · BDM Pengabdian Kepada Masyarakat</h3><p class="tl-org">Bersama Dalam Musik (BDM) · Jakarta</p><ul><li>Performed as a drummer and percussionist at Wisuda BINUS University.</li><li>Managed performers to be punctual and meet a set standard.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Aug 2026</div><div><h3>Regional President &amp; Performer · Wisuda 75</h3><p class="tl-org">Bersama Dalam Musik (BDM) · Jakarta</p><ul><li>Performed as a drummer and percussionist at Wisuda BINUS University.</li><li>Managed performers to be punctual and responsible for their duties.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Aug 2025 – Jun 2026</div><div><h3>Freshmen Leader &amp; Freshmen Partner</h3><p class="tl-org">First Year Program (FYP) Binusian 2029 · Tangerang</p><ul><li>Mentored and supported 7-9 freshmen as they adapted to university life.</li><li>Facilitated learning sessions and delivered materials to over 60 freshmen during an 8-day orientation.</li><li>Held weekly meetups to keep the freshmen transition smooth.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Sep 2024 – Jan 2026</div><div><h3>Member</h3><p class="tl-org">Bina Nusantara Computer Club (BNCC) · Tangerang</p><ul><li>Weekly lessons on UI/UX design principles for mobile apps.</li><li>Weekly lessons on back-end programming with the Laravel framework.</li></ul></div></div>
-<div class="tl-item"><div class="tl-date">Nov 2025</div><div><h3>Committee</h3><p class="tl-org">Binus Festival Even Semester · Tangerang</p><ul><li>Supported senior students running their entrepreneurship booth, overseeing daily operations and logistics.</li></ul></div></div>
-  </section>
+  <!-- ===================== CAPABILITIES ===================== -->
+  <section class="band tint" id="capabilities">
+    <div class="shell">
+      <div class="head reveal">
+        <div>
+          <p class="tag">Capabilities</p>
+          <h2>What I can do</h2>
+        </div>
+        <p>Open any row to see the tools behind it and where to find it in this portfolio.</p>
+      </div>
 
-  <section class="project" id="contact">
-    <div class="head"><h2>Contact</h2><div><p>Open to collaborating on high-impact projects. Say hello.</p></div></div>
-    <div class="links">
-      <a class="btn" href="mailto:braviejesimiel@gmail.com">braviejesimiel@gmail.com</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/axell-bravie-jesimiel/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/forninja" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="https://www.instagram.com/axellbravie" target="_blank" rel="noopener">Instagram</a>
+      <div class="caps reveal">
+        <div class="cap is-open">
+          <button aria-expanded="true">
+            <h3>Data and business intelligence</h3>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="body" style="height:auto">
+            <div class="body-inner">
+              <div>
+                <p>I clean a dataset, model it, and build the view that answers the question: revenue by category, volume over time, where the drop-off is. Business intelligence is my specialization at BINUS.</p>
+                <a class="jump" href="#uber">See the Uber dashboard</a>
+              </div>
+              <div class="chips">
+                <span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">Microsoft Excel</span>
+                <span class="chip">Power BI</span><span class="chip">Oracle APEX</span><span class="chip">SQL Server Management Studio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap">
+          <button aria-expanded="false">
+            <h3>Product and UI/UX design</h3>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="body">
+            <div class="body-inner">
+              <div>
+                <p>User flows, wireframes and high-fidelity screens in Figma, built on what people said they needed. I learned the fundamentals through weekly UI/UX sessions at BNCC.</p>
+                <a class="jump" href="#huddle">See Huddle</a>
+              </div>
+              <div class="chips">
+                <span class="chip">Figma</span><span class="chip">User research</span><span class="chip">Prototyping</span><span class="chip">Canva</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap">
+          <button aria-expanded="false">
+            <h3>Web development</h3>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="body">
+            <div class="body-inner">
+              <div>
+                <p>Front end with HTML, CSS and JavaScript, back end with PHP and Laravel, and the database underneath. Enough to take a ticketing idea from an empty folder to a working checkout.</p>
+                <a class="jump" href="#tiketin">See Tiketin</a>
+              </div>
+              <div class="chips">
+                <span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span>
+                <span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Visual Studio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap">
+          <button aria-expanded="false">
+            <h3>Leading a team</h3>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="body">
+            <div class="body-inner">
+              <div>
+                <p>Regional President for Bersama Dalam Musik at Alam Sutera, and a Freshmen Leader who delivered an eight-day orientation to more than sixty students. Mostly it is scheduling, delegating and following up.</p>
+                <a class="jump" href="#path">See the timeline</a>
+              </div>
+              <div class="chips">
+                <span class="chip">Team leadership</span><span class="chip">Task delegation</span><span class="chip">Scrum master</span>
+                <span class="chip">Project management</span><span class="chip">Strategic planning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cap">
+          <button aria-expanded="false">
+            <h3>Drums and percussion</h3>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="body">
+            <div class="body-inner">
+              <div>
+                <p>I play drums and percussion at BINUS graduation ceremonies with Bersama Dalam Musik, and took first place in three consecutive regional band competitions in high school.</p>
+                <a class="jump" href="side-quest.html">See my side quest</a>
+              </div>
+              <div class="chips">
+                <span class="chip">Drums</span><span class="chip">Percussion</span><span class="chip">Live performance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <footer>
-    <h2>Thank You</h2>
-    <p>Axell Bravie Jesimiel’s Creative Portfolio · 2026</p>
-  </footer>
+  <!-- ===================== WORK ===================== -->
+  <section class="band" id="work">
+    <div class="shell">
+      <div class="head reveal">
+        <div>
+          <p class="tag">Selected work</p>
+          <h2>Four things<br>I built</h2>
+        </div>
+        <p>Two data projects, one app design and one web app. Click any screen to see it full size.</p>
+      </div>
+
+      <div class="work">
+
+        <!-- Uber -->
+        <article class="piece wide" id="uber">
+          <div class="piece-aside reveal">
+            <p class="tag">Data visualization</p>
+            <h3>Uber dataset dashboard</h3>
+            <p>An interactive dashboard that reads a year of corporate travel: how many trips, how far, how long and what for. Filters by category and quarter let a manager check one team or one quarter at a time.</p>
+            <div class="meta"><span class="chip">Power BI</span><span class="chip">Data modelling</span><span class="chip">Excel</span></div>
+            <div class="stats">
+              <div><b><span data-count="1224">1,224</span></b><span>Trips recorded</span></div>
+              <div><b><span data-count="9084">9,084</span></b><span>Miles travelled</span></div>
+              <div><b><span data-count="18">18</span></b><span>Average minutes</span></div>
+              <div><b>Oct</b><span>Busiest month</span></div>
+            </div>
+            <ul class="notes">
+              <li>Mileage holds steady all year, spikes in October, then drops in November.</li>
+              <li>After uncategorized trips, meetings and meals lead the purpose chart.</li>
+              <li>Longer trips take longer, with a clear positive correlation.</li>
+              <li>Almost every ride is business; personal use is a thin slice.</li>
+            </ul>
+          </div>
+          <div class="frames reveal">
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: dashboard overview">
+              <img src="assets/img/uber-1.png" alt="Dashboard header with trip totals, a mileage trend line and a trip purpose bar chart" loading="lazy" width="1463" height="589">
+              <figcaption>Totals, mileage trend and trip purpose</figcaption>
+            </figure>
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: distance versus time">
+              <img src="assets/img/uber-2.png" alt="Scatter plot of distance against time next to a donut chart of business versus personal use" loading="lazy" width="1324" height="419">
+              <figcaption>Distance against time, and the business-personal split</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Huddle -->
+        <article class="piece" id="huddle">
+          <div class="piece-aside reveal">
+            <p class="tag">Mobile app design</p>
+            <h3>Huddle</h3>
+            <p>A mental well-being app where someone can say how they feel without performing for anyone. Onboarding asks what brought you here, and the answer shapes the home feed, the communities you see and the prompts you get.</p>
+            <div class="meta"><span class="chip">Figma</span><span class="chip">UI/UX</span><span class="chip">User research</span></div>
+            <ul class="notes">
+              <li>Reactions stay hidden so support reads as honest, not performative.</li>
+              <li>Journal prompts and a mood history to look back on.</li>
+              <li>Communities with a support team on hand.</li>
+              <li>A nudge to stop scrolling, a breathing exercise, and a last check-in before you leave.</li>
+            </ul>
+          </div>
+          <div class="frames reveal">
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: Huddle brand screen">
+              <img src="assets/img/huddle-cover.png" alt="Huddle logo on a purple background with supportive messages in speech bubbles" loading="lazy" width="617" height="344">
+              <figcaption>Brand and tone</figcaption>
+            </figure>
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: onboarding screens">
+              <img src="assets/img/huddle-1.png" alt="Splash screen and three onboarding screens introducing the app" loading="lazy" width="912" height="469">
+              <figcaption>Onboarding</figcaption>
+            </figure>
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: mood check-in and home feed">
+              <img src="assets/img/huddle-2.png" alt="Mood check-in questions, the home feed with a daily prompt, and a list of communities" loading="lazy" width="816" height="436">
+              <figcaption>Check in, then land somewhere useful</figcaption>
+            </figure>
+            <div class="frames duo">
+              <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: sharing and chat">
+                <img src="assets/img/huddle-3.png" alt="Community chat, a share-your-feelings composer and a support conversation" loading="lazy" width="798" height="439">
+                <figcaption>Share and connect</figcaption>
+              </figure>
+              <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: care features">
+                <img src="assets/img/huddle-4.png" alt="Profile with mood history, a take-a-break prompt, a breathing exercise and community matching" loading="lazy" width="853" height="432">
+                <figcaption>Care built in</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tiketin -->
+        <article class="piece" id="tiketin">
+          <div class="piece-aside reveal">
+            <p class="tag">Web app</p>
+            <h3>Tiketin</h3>
+            <p>A concert ticketing site built for the Datmod Lab. Event cards carry their own urgency, so a visitor sees what is nearly gone before they click, then pays with the method they already use and downloads the ticket.</p>
+            <div class="meta"><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">MySQL</span></div>
+            <ul class="notes">
+              <li>Status labels on every poster: ends in three days, ends in one day, sold out.</li>
+              <li>Checkout with QRIS, GoPay, OVO or BCA.</li>
+              <li>A ticket list with the running total and a download button per ticket.</li>
+            </ul>
+          </div>
+          <div class="frames reveal">
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: Tiketin home page">
+              <img src="assets/img/tiketin-1.png" alt="Tiketin home page showing three upcoming concert posters with status labels" loading="lazy" width="813" height="461">
+              <figcaption>Browse upcoming concerts</figcaption>
+            </figure>
+            <div class="frames duo">
+              <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: checkout">
+                <img src="assets/img/tiketin-2.png" alt="Checkout page with event details, price and payment options" loading="lazy" width="869" height="495">
+                <figcaption>Checkout</figcaption>
+              </figure>
+              <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: ticket list">
+                <img src="assets/img/tiketin-3.png" alt="Ticket page listing purchased tickets with download buttons and a total" loading="lazy" width="795" height="429">
+                <figcaption>Your tickets</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Grocery -->
+        <article class="piece wide" id="grocery">
+          <div class="piece-aside reveal">
+            <p class="tag">Data modelling</p>
+            <h3>Grocery sales model</h3>
+            <p>Nearly two hundred thousand sales rows joined to a product table in Excel, then summarized with pivot tables until the category and seasonal patterns were visible.</p>
+            <div class="meta"><span class="chip">Excel</span><span class="chip">PivotTable</span><span class="chip">Data modelling</span></div>
+            <div class="stats">
+              <div><b><span data-count="197984">197,984</span></b><span>Sales records</span></div>
+              <div><b><span data-count="11">11</span></b><span>Product categories</span></div>
+              <div><b>Rp1.19T</b><span>Total revenue</span></div>
+              <div><b>Jan&ndash;May</b><span>Period covered</span></div>
+            </div>
+            <ul class="notes">
+              <li>Confections lead on revenue at roughly Rp155 billion, with meat close behind.</li>
+              <li>Grain and shellfish sit at the bottom, around Rp82 billion each.</li>
+              <li>Volume is flat from January to April, then falls sharply in May.</li>
+              <li>Average income per sale lands near Rp6 million, highest for snails.</li>
+            </ul>
+          </div>
+          <div class="frames reveal">
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: pivot tables and charts">
+              <img src="assets/img/grocery-dashboard.png" alt="Excel sheet with revenue pivot tables, a category bar chart, a donut chart and monthly sales charts" loading="lazy" width="1451" height="700">
+              <figcaption>Pivot tables and charts</figcaption>
+            </figure>
+            <figure class="shot" tabindex="0" role="button" aria-label="Open larger image: product table">
+              <img src="assets/img/grocery-data.png" alt="Product table with ID, name, price, category, class and vitality days" loading="lazy" width="951" height="698">
+              <figcaption>The product table underneath</figcaption>
+            </figure>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PATH ===================== -->
+  <section class="band tint" id="path">
+    <div class="shell">
+      <div class="head reveal">
+        <div>
+          <p class="tag">Path</p>
+          <h2>Where I have been</h2>
+        </div>
+        <p>Leadership and organization roles, most recent first, alongside what I studied.</p>
+      </div>
+
+      <div class="rail reveal">
+        <span class="rail-fill" aria-hidden="true"></span>
+
+        <div class="stop">
+          <p class="when">Nov 2025 &mdash; present</p>
+          <div>
+            <h3>Regional President, Alam Sutera</h3>
+            <p class="where">Bersama Dalam Musik, Jakarta</p>
+            <ul><li>Lead members and activists at Alam Sutera and keep weekly practice active and well attended.</li></ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Oct 2026</p>
+          <div>
+            <h3>Speaker, community service programme</h3>
+            <p class="where">Bersama Dalam Musik, Jakarta</p>
+            <ul>
+              <li>Performed on drums and percussion at the BINUS University graduation.</li>
+              <li>Kept performers on schedule and holding to the standard set for the event.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Aug 2026</p>
+          <div>
+            <h3>Regional President and performer, Wisuda 75</h3>
+            <p class="where">Bersama Dalam Musik, Jakarta</p>
+            <ul>
+              <li>Performed on drums and percussion at the BINUS University graduation.</li>
+              <li>Made sure every performer knew their duty and arrived on time.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Aug 2025 &mdash; Jun 2026</p>
+          <div>
+            <h3>Freshmen Leader and Freshmen Partner</h3>
+            <p class="where">First Year Program, Binusian 2029, Tangerang</p>
+            <ul>
+              <li>Mentored seven to nine freshmen through their first months at university.</li>
+              <li>Ran learning sessions and delivered material to more than sixty students across an eight-day orientation.</li>
+              <li>Held weekly meetups so nobody fell through the gap.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Sep 2024 &mdash; Jan 2026</p>
+          <div>
+            <h3>Member</h3>
+            <p class="where">Bina Nusantara Computer Club, Tangerang</p>
+            <ul>
+              <li>Weekly lessons on the design principles behind a mobile app.</li>
+              <li>Weekly lessons on back-end development with Laravel.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Nov 2025</p>
+          <div>
+            <h3>Committee</h3>
+            <p class="where">Binus Festival Even Semester, Tangerang</p>
+            <ul><li>Supported senior students running an entrepreneurship booth, covering daily operations and logistics.</li></ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Sep 2024 &mdash; present</p>
+          <div>
+            <h3>Bachelor of Information System, GPA 3.85</h3>
+            <p class="where">BINUS University, Tangerang</p>
+            <ul><li>Specializing in business intelligence.</li></ul>
+          </div>
+        </div>
+
+        <div class="stop">
+          <p class="when">Jul 2021 &mdash; Jun 2024</p>
+          <div>
+            <h3>Science graduate</h3>
+            <p class="where">Dian Harapan Daan Mogot Senior High School, Jakarta</p>
+            <ul>
+              <li>Senior member of the Student Council, managing projects for school events.</li>
+              <li>First place in three consecutive regional band competitions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="credits reveal" data-stagger>
+        <div class="credit"><b>Applied Database Systems using Oracle AI Database</b><span>Oracle Academy, June 2026</span></div>
+        <div class="credit"><b>Freshmen Leader, First Year Program Binusian 2029</b><span>BINUS University, February 2026</span></div>
+        <div class="credit"><b>DIG IN Business Case Competition</b><span>HIMSISFO, December 2025</span></div>
+        <div class="credit"><b>Wisuda 71 Performer</b><span>Bersama Dalam Musik, May 2025</span></div>
+        <div class="credit"><b>Azure AI Basic Fundamentals</b><span>GreatNusa with ElevAIte, April 2025</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SIDE QUEST TEASER ===================== -->
+  <section class="band deep">
+    <div class="shell">
+      <div class="head reveal">
+        <div>
+          <p class="tag">Off screen</p>
+          <h2>My side quest</h2>
+        </div>
+        <p>Two things that keep time outside the studio: a drum kit and a ten-kilometre route.</p>
+      </div>
+
+      <div class="quests">
+        <article class="quest reveal">
+          <div class="quest-text">
+            <h3>Drumming</h3>
+            <p>Rhythm is my reset button. I play drums and percussion with Bersama Dalam Musik, have performed at BINUS graduation ceremonies, lead the Alam Sutera region, and won three regional band competitions back to back.</p>
+            <div class="meta"><span class="chip">Drums</span><span class="chip">Percussion</span><span class="chip">Live performance</span></div>
+          </div>
+          <div class="quest-pic"><img class="high" src="assets/img/drums.jpg" alt="Axell Bravie Jesimiel performing on stage" loading="lazy" width="1200" height="1200"></div>
+        </article>
+
+        <article class="quest reveal">
+          <div class="quest-text">
+            <h3>Running</h3>
+            <p>Running is the gap between projects: steady, solo and the fastest way to clear my head. The discipline that keeps a beat steady is the same one that keeps a pace honest over ten kilometres.</p>
+            <div class="meta"><span class="chip">10K</span><span class="chip">Endurance</span><span class="chip">Road running</span></div>
+          </div>
+          <div class="quest-pic"><img src="assets/img/running.jpg" alt="Axell Bravie Jesimiel finishing a 10K road race" loading="lazy" width="900" height="1200"></div>
+        </article>
+      </div>
+
+      <p class="reveal" style="margin-top:28px"><a class="btn ghost" href="side-quest.html" style="color:#fff;border-color:rgba(255,255,255,.3)">Open the full side quest</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="band deep" id="contact" style="padding-top:0;padding-bottom:0">
+    <div class="shell">
+      <div class="contact">
+        <div class="reveal">
+          <p class="tag">Contact</p>
+          <h2>Let’s build<br>something.</h2>
+          <p style="color:#a9bddf;margin-top:20px;max-width:38ch">Open to internships and collaboration in data, design and web. The inbox is the fastest way in.</p>
+        </div>
+        <div class="wires reveal" data-stagger>
+          <a class="wire" href="mailto:braviejesimiel@gmail.com"><small>Email</small><b>braviejesimiel@gmail.com</b><i>&#8599;</i></a>
+          <a class="wire" href="https://www.linkedin.com/in/axell-bravie-jesimiel/" target="_blank" rel="noopener"><small>LinkedIn</small><b>axell-bravie-jesimiel</b><i>&#8599;</i></a>
+          <a class="wire" href="https://github.com/forninja" target="_blank" rel="noopener"><small>GitHub</small><b>forninja</b><i>&#8599;</i></a>
+          <a class="wire" href="https://www.instagram.com/axellbravie" target="_blank" rel="noopener"><small>Instagram</small><b>axellbravie</b><i>&#8599;</i></a>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span>Axell Bravie Jesimiel, portfolio 2026</span>
+        <span><a href="#top">Back to top</a></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image">
+  <button class="close" aria-label="Close image">&times;</button>
+  <figure style="margin:0;text-align:center">
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
 </div>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
