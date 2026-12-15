@@ -16,12 +16,12 @@
 
 :root{
   --paper:#ffffff;
-  --mist:#eef3ff;
+  --mist:#f4f4f5;
   --ink:#0a1733;
-  --slate:#58688a;
+  --slate:#636974;
   --blue:#1d4ed8;
   --azure:#5b9bff;
-  --hair:#dde6f8;
+  --hair:#e4e4e7;
 
   --display:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
   --text:'Instrument Sans','Segoe UI',Arial,sans-serif;
@@ -149,7 +149,7 @@ html.lenis,html.lenis body{height:auto}
 .head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(20px,4vw,64px); align-items:end; margin-bottom:clamp(36px,5vw,64px)}
 .head h2{font-size:clamp(2.3rem,5.4vw,4.2rem)}
 .head p{color:var(--slate); max-width:46ch}
-.deep .head p{color:#a9bddf}
+.deep .head p{color:#b0b5bd}
 .tag{display:inline-block; font-size:.82rem; margin-bottom:14px}
 .head .tag,.piece-aside .tag,.contact .tag{color:var(--blue)}
 .deep .head .tag,.deep .contact .tag{color:var(--azure)}
@@ -259,9 +259,9 @@ html.lenis,html.lenis body{height:auto}
 .quest:nth-child(even) .quest-pic{order:-1}
 .quest-text{padding:clamp(28px,4vw,54px); display:flex; flex-direction:column; gap:16px}
 .quest-text h3{font-size:clamp(1.9rem,3.6vw,2.9rem)}
-.quest-text p{color:#a9bddf; max-width:42ch}
+.quest-text p{color:#b0b5bd; max-width:42ch}
 .quest .meta{margin-top:auto}
-.quest .chip{background:transparent; border-color:rgba(255,255,255,.25); color:#cddcf7}
+.quest .chip{background:transparent; border-color:rgba(255,255,255,.25); color:#d4d7dc}
 .quest-pic{position:relative; overflow:hidden; min-height:420px}
 .quest-pic img{position:absolute; inset:-5% 0; width:100%; height:110%; object-fit:cover; object-position:50% 50%; will-change:transform}
 .quest-pic img.high{object-position:50% 8%}
@@ -272,7 +272,7 @@ html.lenis,html.lenis body{height:auto}
 .wires{display:grid; gap:2px}
 .wire{display:flex; align-items:center; justify-content:space-between; gap:20px; padding:18px 0; border-bottom:1px solid rgba(255,255,255,.14); text-decoration:none; color:#fff; transition:padding-left .35s var(--ease)}
 .wire:hover{padding-left:10px}
-.wire small{color:#8ea8d6; font-size:.84rem; min-width:72px}
+.wire small{color:#979ca5; font-size:.84rem; min-width:72px}
 .wire b{font-weight:500; font-family:var(--display); font-size:clamp(1rem,1.7vw,1.22rem); flex:1; overflow-wrap:anywhere}
 .wire i{font-style:normal; color:var(--azure); transition:transform .35s var(--ease)}
 .wire:hover i{transform:translateX(4px)}
@@ -281,24 +281,24 @@ html.lenis,html.lenis body{height:auto}
 button.wire{width:100%; text-align:left; cursor:copy}
 .wire .state{
   flex:none; border:1px solid rgba(255,255,255,.28); border-radius:999px;
-  padding:6px 15px; font-size:.82rem; color:#cddcf7; white-space:nowrap;
+  padding:6px 15px; font-size:.82rem; color:#d4d7dc; white-space:nowrap;
   transition:background .25s, border-color .25s, color .25s;
 }
 button.wire:hover .state,button.wire:focus-visible .state{background:rgba(255,255,255,.12); border-color:var(--azure); color:#fff}
 button.wire.is-done .state{background:var(--azure); border-color:var(--azure); color:var(--ink); font-weight:600}
 button.wire.is-manual .state{background:transparent; border-color:#f0b429; color:#f0b429}
-.mail-alt{padding-top:18px; font-size:.88rem; color:#8ea8d6}
+.mail-alt{padding-top:18px; font-size:.88rem; color:#979ca5}
 .mail-alt a{color:var(--azure)}
 .wires b::selection{background:var(--azure); color:var(--ink)}
 
-.foot{padding:30px 0 40px; border-top:1px solid rgba(255,255,255,.14); margin-top:clamp(44px,6vw,80px); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; color:#8ea8d6; font-size:.86rem}
-.foot a{color:#cddcf7}
+.foot{padding:30px 0 40px; border-top:1px solid rgba(255,255,255,.14); margin-top:clamp(44px,6vw,80px); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; color:#979ca5; font-size:.86rem}
+.foot a{color:#d4d7dc}
 
 /* ---------- lightbox ---------- */
 .lightbox{position:fixed; inset:0; z-index:90; display:none; align-items:center; justify-content:center; padding:clamp(16px,4vw,52px); background:rgba(8,17,38,.92); backdrop-filter:blur(6px)}
 .lightbox.is-open{display:flex}
 .lightbox img{max-width:100%; max-height:86vh; width:auto; border-radius:14px; box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
-.lightbox figcaption{color:#cddcf7; text-align:center; font-size:.9rem; margin-top:14px}
+.lightbox figcaption{color:#d4d7dc; text-align:center; font-size:.9rem; margin-top:14px}
 .lightbox .close{position:absolute; top:clamp(14px,3vw,26px); right:clamp(14px,3vw,26px); width:46px; height:46px; border-radius:50%; border:1px solid rgba(255,255,255,.3); color:#fff; font-size:1.3rem; line-height:1}
 .lightbox .close:hover{background:rgba(255,255,255,.12)}
 
