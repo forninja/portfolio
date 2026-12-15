@@ -68,8 +68,12 @@ html.lenis,html.lenis body{height:auto}
 .bar.is-stuck{border-bottom-color:var(--hair); background:rgba(255,255,255,.94)}
 .bar .shell{display:flex; align-items:center; justify-content:space-between; width:100%; gap:24px}
 .mark{display:flex; align-items:center; gap:11px; text-decoration:none; font-family:var(--display); font-weight:600; font-size:1.05rem; letter-spacing:-.025em}
-.mark .mono{flex:none; font-size:1.3rem; font-weight:700; letter-spacing:-.07em; line-height:1}
-.mark .rule{flex:none; width:1px; height:19px; background:var(--hair)}
+.mark .mono{
+  flex:none; width:33px; height:33px; border-radius:50%;
+  border:1.4px solid var(--blue); color:var(--blue);
+  display:grid; place-items:center; line-height:1;
+  font-size:.72rem; font-weight:600; letter-spacing:0;
+}
 .menu{display:flex; align-items:center; gap:4px}
 .menu a{
   position:relative; text-decoration:none; font-size:.92rem; color:var(--slate);
