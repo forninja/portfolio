@@ -287,8 +287,6 @@ button.wire{width:100%; text-align:left; cursor:copy}
 button.wire:hover .state,button.wire:focus-visible .state{background:rgba(255,255,255,.12); border-color:var(--azure); color:#fff}
 button.wire.is-done .state{background:var(--azure); border-color:var(--azure); color:var(--ink); font-weight:600}
 button.wire.is-manual .state{background:transparent; border-color:#f0b429; color:#f0b429}
-.mail-alt{padding-top:18px; font-size:.88rem; color:#979ca5}
-.mail-alt a{color:var(--azure)}
 .wires b::selection{background:var(--azure); color:var(--ink)}
 
 .foot{padding:30px 0 40px; border-top:1px solid rgba(255,255,255,.14); margin-top:clamp(44px,6vw,80px); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; color:#979ca5; font-size:.86rem}
