@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Axell Bravie Jesimiel — Dark Metronome design tokens
+   Tailwind v4 CSS-first theme.
+   ============================================================ */
+@theme {
+  /* palette — light, blue & white (AA-checked on #ffffff) */
+  --color-paper: #ffffff;
+  --color-mist: #f4f4f5;
+  --color-deep: #f5f6f8;
+  --color-ink: #0a1733;
+  --color-slate: #636974;
+  --color-azure: #2d5ff5;
+  --color-azure-lite: #3d6af2;
+  --color-hair: #e4e4e7;
+
+  /* type — mapped to next/font local variables set on <html> */
+  --font-display: var(--f-display), "Segoe UI", Arial, sans-serif;
+  --font-mono: var(--f-mono), "SFMono-Regular", ui-monospace, monospace;
+  --font-sans: var(--f-text), "Segoe UI", Arial, sans-serif;
+
+  /* tempo — beat-inspired easing curves */
+  --ease-beat: cubic-bezier(0.2, 0, 0, 1);
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+
+  /* accordion height animations (Radix) */
+  --animate-acc-down: acc-down 0.32s cubic-bezier(0.2, 0, 0, 1);
+  --animate-acc-up: acc-up 0.28s cubic-bezier(0.2, 0, 0, 1);
+  --animate-fade-in: fade-in 0.25s ease;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes acc-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+@keyframes acc-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-azure);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-azure);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* beat-grid backdrop — vertical bars, every 4th is an accent "bar line" */
+.beat-grid {
+  background-image:
+    linear-gradient(180deg, rgba(45, 95, 245, 0.05), rgba(255, 255, 255, 0) 60%),
+    repeating-linear-gradient(90deg, rgba(45, 95, 245, 0.12) 0 1px, transparent 1px 352px),
+    repeating-linear-gradient(90deg, #ebeced 0 1px, transparent 1px 88px);
+  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 70%, transparent);
+  mask-image: linear-gradient(180deg, #000 0, #000 70%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
