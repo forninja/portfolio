@@ -1,7 +1,6 @@
 export const site = {
   name: "Axell Bravie Jesimiel",
   initials: "AB",
-  eyebrow: "Business Intelligence at BINUS University",
   tagline: "The goal is the process, not always the result.",
   nav: [
     { label: "About", href: "/#about" },
@@ -21,7 +20,7 @@ export const site = {
     lede: "I like the part of a problem where messy input becomes something a person can act on, whether that is a pivot table, a mood check-in screen or a checkout flow.",
     body: [
       "I study Information Systems at BINUS University, specializing in business intelligence, with working knowledge of Python, MySQL, Excel, Power BI and Figma.",
-      "My projects usually start with user research and end in a chart or a screen. Outside class I lead a music community at Alam Sutera, mentor first-year students, and run when I need to think.",
+      "My projects usually start with user research and end in a chart or a screen. Outside class I lead a music community at Alam Sutera, guide first-year students, and run when I need to think.",
     ],
     facts: [
       { k: "University", v: "BINUS University" },
@@ -32,7 +31,7 @@ export const site = {
     ],
   },
   contact: {
-    blurb: "Open to internships and collaboration in data, design and web. The inbox is the fastest way in.",
+    blurb: "Open to internships and collaboration in data, design and web. Lets Work!",
     email: "braviejesimiel@gmail.com",
     links: [
       { k: "LinkedIn", v: "Axell Bravie Jesimiel", href: "https://www.linkedin.com/in/axell-bravie-jesimiel/" },
