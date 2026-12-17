@@ -14,9 +14,6 @@ export function Hero() {
       <div className="relative mx-auto max-w-[1280px] px-6 sm:px-14">
         <div className="flex flex-wrap items-end gap-10 pt-20">
           <div className="min-w-0 flex-1 basis-[560px] pb-12">
-            <Reveal>
-              <p className="mb-7 text-[15px] font-medium text-azure">{site.eyebrow}</p>
-            </Reveal>
             <Reveal delay={0.05}>
               <h1 className="font-display text-[clamp(3.1rem,10vw,7.2rem)] font-extrabold leading-[0.92] tracking-[-0.045em]">
                 Axell Bravie
