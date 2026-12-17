@@ -23,9 +23,6 @@ export default function SideQuestPage() {
           <div className="beat-grid pointer-events-none absolute inset-0" aria-hidden />
           <Playhead />
           <div className="relative mx-auto max-w-[1280px] px-6 pt-20 sm:px-14">
-            <Reveal>
-              <p className="mb-6 text-[15px] font-medium text-azure">{sideQuest.eyebrow}</p>
-            </Reveal>
             <Reveal delay={0.05}>
               <h1 className="font-display text-[clamp(3rem,9vw,6.5rem)] font-extrabold leading-[0.92] tracking-[-0.04em]">
                 My side
