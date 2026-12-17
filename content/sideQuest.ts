@@ -1,6 +1,5 @@
 export const sideQuest = {
-  eyebrow: "Off screen and away from the dataset",
-  title: "My side quest",
+  title: "My side quest(s)",
   intro: "Two things keep time for me outside the studio: a drum kit on a graduation stage, and a ten-kilometre road route early in the morning.",
   counters: [
     { value: 3, label: "Regional titles in a row", suffix: "×" },
