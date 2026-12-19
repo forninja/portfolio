@@ -100,6 +100,12 @@
     transform: none;
     box-shadow: none;
   }
+
+  /* Navbar: simple hover — keep a subtle lift, drop the box/shadow */
+  header a:hover,
+  header a:active {
+    box-shadow: none;
+  }
 }
 
 /* beat-grid backdrop — vertical bars, every 4th is an accent "bar line" */
