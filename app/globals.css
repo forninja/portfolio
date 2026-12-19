@@ -91,6 +91,15 @@
     transform: translateY(0);
     box-shadow: 0 4px 10px -6px rgba(10, 23, 51, 0.32);
   }
+
+  /* Contact section: no lift / drop shadow on hover */
+  #contact a:hover,
+  #contact button:hover,
+  #contact a:active,
+  #contact button:active {
+    transform: none;
+    box-shadow: none;
+  }
 }
 
 /* beat-grid backdrop — vertical bars, every 4th is an accent "bar line" */
