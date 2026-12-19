@@ -51,16 +51,16 @@ export function Nav() {
       }`}
     >
       <nav className="mx-auto flex h-18 max-w-[1280px] items-center justify-between px-6 sm:px-14">
-        <NavLink href="/" className="flex items-center gap-3 font-display text-[17px] font-bold tracking-tight">
+        <NavLink href="/" className="-mx-2 flex items-center gap-3 rounded-lg px-2 py-1 font-display text-[17px] font-bold tracking-tight hover:bg-mist">
           <span className="flex size-8 items-center justify-center rounded-full border-[1.4px] border-azure text-[11px] font-bold text-azure">
             {site.initials}
           </span>
           {site.name}
         </NavLink>
 
-        <div className="hidden items-center gap-7 text-[14.5px] text-slate md:flex">
+        <div className="hidden items-center gap-6 text-[14.5px] text-slate md:flex">
           {site.nav.map((item) => (
-            <NavLink key={item.href} href={item.href} className="transition-colors hover:text-ink">
+            <NavLink key={item.href} href={item.href} className="rounded-md px-2.5 py-1.5 hover:bg-mist hover:text-ink">
               {item.label}
             </NavLink>
           ))}
@@ -87,7 +87,7 @@ export function Nav() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="border-b border-hair py-3 text-ink last:border-b-0"
+                className="border-b border-hair py-3 text-ink last:border-b-0 hover:text-azure"
               >
                 {item.label}
               </NavLink>

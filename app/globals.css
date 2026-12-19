@@ -69,6 +69,28 @@
     max-width: 100%;
     height: auto;
   }
+
+  /* Consistent hover for everything clickable: lift + drop shadow */
+  a,
+  button,
+  [role="button"],
+  summary {
+    transition: transform 0.18s var(--ease-beat), box-shadow 0.18s var(--ease-beat),
+      border-color 0.18s var(--ease-beat), color 0.18s var(--ease-beat),
+      background-color 0.18s var(--ease-beat);
+  }
+  a:hover,
+  button:hover,
+  [role="button"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px -10px rgba(10, 23, 51, 0.28);
+  }
+  a:active,
+  button:active,
+  [role="button"]:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px -6px rgba(10, 23, 51, 0.32);
+  }
 }
 
 /* beat-grid backdrop — vertical bars, every 4th is an accent "bar line" */
@@ -84,5 +106,17 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  a,
+  button,
+  [role="button"],
+  summary {
+    transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease !important;
+  }
+  a:hover,
+  button:hover,
+  [role="button"]:hover {
+    transform: none !important;
+    box-shadow: none !important;
   }
 }

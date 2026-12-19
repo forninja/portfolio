@@ -12,14 +12,14 @@ export function ImageFrame({ src, alt, caption, priority }: Props) {
       <Dialog.Trigger asChild>
         <button
           type="button"
-          className="group relative block w-full overflow-hidden rounded-xl border border-hair bg-mist text-left focus-visible:outline-2 focus-visible:outline-azure"
+          className="relative block w-full overflow-hidden rounded-xl border border-hair bg-mist text-left focus-visible:outline-2 focus-visible:outline-azure"
         >
           <Image
             src={src}
             alt={alt}
             width={1200}
             height={760}
-            className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
+            className="h-auto w-full"
             priority={priority}
           />
           {caption && (
