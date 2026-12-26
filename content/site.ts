@@ -3,7 +3,9 @@ export const site = {
   initials: "AB",
   tagline: "The goal is the process, not always the result.",
   // Availability badge in the hero. Set to "" to hide it (don't delete the line).
-  status: "Open to work",
+  status: "Open to internship",
+  // CV download. Set to "" to hide the button (don't delete the line).
+  cvUrl: "/Axell_Bravie_Jesimiel_CV.pdf",
   nav: [
     { label: "About", href: "/#about" },
     { label: "Capabilities", href: "/#capabilities" },

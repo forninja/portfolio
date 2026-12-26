@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Download } from "lucide-react";
 import { site } from "@/content/site";
 import { Reveal } from "@/components/interactive/Reveal";
 import { Playhead } from "@/components/interactive/Playhead";
@@ -49,6 +50,16 @@ export function Hero() {
                 >
                   Get in touch
                 </Link>
+                {site.cvUrl ? (
+                  <a
+                    href={site.cvUrl}
+                    download="Axell Bravie Jesimiel CV.pdf"
+                    className="inline-flex h-12 items-center gap-2 rounded-full border border-hair px-6 text-[15px] font-semibold text-ink transition-colors hover:border-ink"
+                  >
+                    <Download size={18} aria-hidden />
+                    Download CV
+                  </a>
+                ) : null}
               </div>
             </Reveal>
           </div>
