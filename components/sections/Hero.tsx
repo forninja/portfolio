@@ -14,6 +14,17 @@ export function Hero() {
       <div className="relative mx-auto max-w-[1280px] px-6 sm:px-14">
         <div className="flex flex-wrap items-end gap-10 pt-20">
           <div className="min-w-0 flex-1 basis-[560px] pb-12">
+            {site.status ? (
+              <Reveal className="mb-7">
+                <span className="inline-flex items-center gap-2 rounded-full border border-hair bg-paper px-3.5 py-1.5 text-[13px] font-medium text-ink">
+                  <span className="relative flex size-2.5" aria-hidden>
+                    <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:hidden"></span>
+                    <span className="relative inline-flex size-2.5 rounded-full bg-emerald-500"></span>
+                  </span>
+                  {site.status}
+                </span>
+              </Reveal>
+            ) : null}
             <Reveal delay={0.05}>
               <h1 className="font-display text-[clamp(3.1rem,10vw,7.2rem)] font-extrabold leading-[0.92] tracking-[-0.045em]">
                 Axell Bravie

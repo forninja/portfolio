@@ -2,6 +2,8 @@ export const site = {
   name: "Axell Bravie Jesimiel",
   initials: "AB",
   tagline: "The goal is the process, not always the result.",
+  // Availability badge in the hero. Set to "" to hide it (don't delete the line).
+  status: "Open to work",
   nav: [
     { label: "About", href: "/#about" },
     { label: "Capabilities", href: "/#capabilities" },
