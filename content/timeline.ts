@@ -1,7 +1,7 @@
 export type TimelineItem = { when: string; role: string; org: string; points: string[] };
 export const timeline: TimelineItem[] = [
   {
-    when: "Nov 2025 — present",
+    when: "Feb 2026 — present",
     role: "Regional President, Alam Sutera",
     org: "Bersama Dalam Musik, Jakarta",
     points: ["Lead members and activists at Alam Sutera and keep weekly practice active and well attended."],
@@ -37,7 +37,18 @@ export const timeline: TimelineItem[] = [
     when: "Sep 2024 — Jan 2026",
     role: "Member",
     org: "Bina Nusantara Computer Club, Tangerang",
-    points: ["Joined workshops and projects in data and software with the campus computer club."],
+    points: [
+      "Took weekly UI/UX lessons on the design principles behind a mobile app.",
+      "Moved on to weekly back-end lessons building with the Laravel framework.",
+    ],
+  },
+  {
+    when: "Nov 2025",
+    role: "Committee",
+    org: "Binus Festival Even Semester, Tangerang",
+    points: [
+      "Supported senior students running their entrepreneurship booth, covering daily operations and logistics.",
+    ],
   },
 ];
 
