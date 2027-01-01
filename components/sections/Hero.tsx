@@ -53,7 +53,7 @@ export function Hero() {
                   href="#work"
                   className="inline-flex h-12 items-center rounded-full bg-azure px-6 text-[15px] font-semibold text-paper"
                 >
-                  See the work
+                  See the projects
                 </Link>
                 <Link
                   href="#contact"

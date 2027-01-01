@@ -22,7 +22,7 @@ export const capabilities: Capability[] = [
     title: "Leading a team",
     blurb: "Keeping people in sync and on schedule, whether that is an orientation cohort or a stage of performers.",
     tools: ["Mentoring", "Event coordination", "Community"],
-    where: "See it in the Path timeline.",
+    where: "See it in the Experience timeline.",
   },
   {
     title: "Drums and percussion",

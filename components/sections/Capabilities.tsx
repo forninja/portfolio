@@ -32,19 +32,22 @@ export function Capabilities() {
               </Accordion.Trigger>
             </Accordion.Header>
             <Accordion.Content className="overflow-hidden data-[state=closed]:animate-acc-up data-[state=open]:animate-acc-down">
-              <div className="grid gap-6 pb-8 md:grid-cols-[minmax(0,1fr)_320px]">
+              <div className="grid gap-8 pb-9 md:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
                 <Reveal>
                   <p className="max-w-[46ch] text-[16px] leading-[1.6] text-slate">{cap.blurb}</p>
                 </Reveal>
                 <div>
-                  <div className="flex flex-wrap gap-2">
+                  <div className="flex flex-wrap gap-2.5">
                     {cap.tools.map((t) => (
-                      <span key={t} className="rounded-full border border-hair px-3 py-1 text-[13px] text-ink">
+                      <span
+                        key={t}
+                        className="rounded-full border border-azure/30 bg-azure/5 px-4 py-2 font-mono text-[15px] font-medium tracking-[-0.01em] text-azure"
+                      >
                         {t}
                       </span>
                     ))}
                   </div>
-                  <p className="mt-4 text-[13px] text-azure-lite">{cap.where}</p>
+                  <p className="mt-5 text-[14px] text-slate">{cap.where}</p>
                 </div>
               </div>
             </Accordion.Content>

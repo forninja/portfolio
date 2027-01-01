@@ -4,7 +4,7 @@ import { Reveal } from "@/components/interactive/Reveal";
 export function Path() {
   return (
     <section id="path" className="mx-auto max-w-[1280px] px-6 py-24 sm:px-14">
-      <p className="mb-3 text-[14px] font-medium text-azure">Path</p>
+      <p className="mb-3 text-[14px] font-medium text-azure">Experience</p>
       <h2 className="mb-12 font-display text-[clamp(2.3rem,5vw,3.6rem)] font-bold tracking-[-0.035em]">
         Leadership &amp; stage
       </h2>

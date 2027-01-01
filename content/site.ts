@@ -8,15 +8,14 @@ export const site = {
   cvUrl: "/Axell_Bravie_Jesimiel_CV.pdf",
   nav: [
     { label: "About", href: "/#about" },
-    { label: "Capabilities", href: "/#capabilities" },
-    { label: "Work", href: "/#work" },
-    { label: "Path", href: "/#path" },
+    { label: "Projects", href: "/#work" },
+    { label: "Experience", href: "/#path" },
     { label: "Side quest", href: "/side-quest" },
     { label: "Contact", href: "/#contact" },
   ],
   counters: [
     { value: 3.85, label: "Grade point average", decimals: 2 },
-    { value: 4, label: "Selected works", suffix: "" },
+    { value: 4, label: "Selected projects", suffix: "" },
     { value: 60, label: "Students mentored", suffix: "+" },
     { value: 3, label: "Band titles in a row", suffix: "×" },
   ],

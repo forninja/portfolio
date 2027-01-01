@@ -7,7 +7,7 @@ export function SelectedWork() {
     <section id="work" className="mx-auto max-w-[1280px] px-6 py-24 sm:px-14">
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
         <div>
-          <p className="mb-3 text-[14px] font-medium text-azure">Selected work</p>
+          <p className="mb-3 text-[14px] font-medium text-azure">Selected projects</p>
           <h2 className="font-display text-[clamp(2.3rem,5vw,3.6rem)] font-bold tracking-[-0.035em]">
             Four things I built
           </h2>
