@@ -24,7 +24,7 @@ const sans = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://axellbravie.vercel.app"),
-  title: "Axell Bravie Jesimiel — Business Intelligence & Product",
+  title: "Axell Bravie Jesimiel Portfolio",
   description:
     "Portfolio of Axell Bravie Jesimiel, an Information Systems student at BINUS University working across business intelligence, product design and web development.",
   openGraph: {
