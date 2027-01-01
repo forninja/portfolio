@@ -35,7 +35,7 @@ export const site = {
     ],
   },
   contact: {
-    blurb: "Open to internships and collaboration in data, design and web. Lets Work!",
+    blurb: "Open to internships and collaboration in data, design and web.",
     email: "braviejesimiel@gmail.com",
     links: [
       { k: "LinkedIn", v: "Axell Bravie Jesimiel", href: "https://www.linkedin.com/in/axell-bravie-jesimiel/" },

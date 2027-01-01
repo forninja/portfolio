@@ -10,10 +10,7 @@ export const timeline: TimelineItem[] = [
     when: "Oct 2026",
     role: "Speaker, community service programme",
     org: "Bersama Dalam Musik, Jakarta",
-    points: [
-      "Performed on drums and percussion at the BINUS University graduation.",
-      "Kept performers on schedule and holding to the standard set for the event.",
-    ],
+    points: ["Spoke to programme participants about starting and sustaining a music community."],
   },
   {
     when: "Aug 2026",
@@ -21,7 +18,7 @@ export const timeline: TimelineItem[] = [
     org: "Bersama Dalam Musik, Jakarta",
     points: [
       "Performed on drums and percussion at the BINUS University graduation.",
-      "Made sure every performer knew their duty and arrived on time.",
+      "Briefed each performer on their part and call time, and kept the set to schedule.",
     ],
   },
   {
@@ -29,9 +26,8 @@ export const timeline: TimelineItem[] = [
     role: "Freshmen Leader and Freshmen Partner",
     org: "First Year Program, Binusian 2029, Tangerang",
     points: [
-      "Mentored seven to nine freshmen through their first months at university.",
+      "Mentored seven to nine freshmen through their first months, with weekly meetups so nobody fell through the gap.",
       "Ran learning sessions and delivered material to more than sixty students across an eight-day orientation.",
-      "Held weekly meetups so nobody fell through the gap.",
     ],
   },
   {

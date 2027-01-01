@@ -4,7 +4,10 @@ export type Project = {
   tag: string;
   stack: string[];
   summary: string;
-  stats: { value: string; label: string }[];
+  /** Numeric KPI strip. Quantitative case studies only — leave undefined otherwise. */
+  stats?: { value: string; label: string }[];
+  /** Hairline metadata row. Used when a project has no numeric KPIs. */
+  meta?: { k: string; v: string }[];
   notes: string[];
   images: string[];
   cover: string;
@@ -40,11 +43,10 @@ export const projects: Project[] = [
     stack: ["Figma", "UI/UX", "User research"],
     summary:
       "A mental-health companion app: daily mood check-ins, gentle prompts, and a calm home that never overwhelms. Designed from user research through to a polished, accessible prototype.",
-    stats: [
-      { value: "Figma", label: "Design tool" },
-      { value: "4", label: "Core screens" },
-      { value: "Mobile", label: "Platform" },
-      { value: "Research", label: "Starting point" },
+    meta: [
+      { k: "Role", v: "Product designer" },
+      { k: "Scope", v: "Research to prototype" },
+      { k: "Screens", v: "4 core flows" },
     ],
     notes: [
       "A home screen that leads with one clear action, not a wall of features.",
@@ -61,11 +63,10 @@ export const projects: Project[] = [
     stack: ["Laravel", "PHP", "MySQL"],
     summary:
       "A concert-ticketing web app: browse events, pick seats and check out. Built front to back with Laravel, with a clean flow from listing to confirmation.",
-    stats: [
-      { value: "Laravel", label: "Framework" },
-      { value: "Full-stack", label: "Scope" },
-      { value: "Events", label: "Domain" },
-      { value: "Checkout", label: "Core flow" },
+    meta: [
+      { k: "Role", v: "Full-stack build" },
+      { k: "Scope", v: "Listing to checkout" },
+      { k: "Data", v: "Relational schema" },
     ],
     notes: [
       "A listing page that makes the next show easy to find.",
@@ -82,11 +83,10 @@ export const projects: Project[] = [
     stack: ["Excel", "Forecasting", "Data modelling"],
     summary:
       "A spreadsheet model that turns raw grocery sales into a readable forecast: trends, category breakdowns and a dashboard a store owner can act on.",
-    stats: [
-      { value: "Excel", label: "Built in" },
-      { value: "Forecast", label: "Output" },
-      { value: "Categories", label: "Breakdown" },
-      { value: "Dashboard", label: "Delivery" },
+    meta: [
+      { k: "Role", v: "Data modelling" },
+      { k: "Scope", v: "Raw sales to forecast" },
+      { k: "Delivery", v: "Dashboard sheet" },
     ],
     notes: [
       "Raw sales cleaned and shaped into one tidy model.",

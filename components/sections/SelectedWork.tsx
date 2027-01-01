@@ -43,16 +43,27 @@ export function SelectedWork() {
               </Reveal>
             </div>
 
-            <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-hair bg-hair sm:grid-cols-4">
-              {p.stats.map((s) => (
-                <div key={s.label} className="bg-paper p-6">
-                  <div className="font-mono text-[clamp(1.1rem,2vw,1.5rem)] font-semibold tracking-[-0.04em] text-azure">
-                    {s.value}
+            {p.stats?.length ? (
+              <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-hair bg-hair sm:grid-cols-4">
+                {p.stats.map((s) => (
+                  <div key={s.label} className="bg-paper p-6">
+                    <div className="font-mono text-[clamp(1.1rem,2vw,1.5rem)] font-semibold tabular-nums tracking-[-0.04em] text-azure">
+                      {s.value}
+                    </div>
+                    <div className="mt-2 text-[13px] text-slate">{s.label}</div>
                   </div>
-                  <div className="mt-2 text-[13px] text-slate">{s.label}</div>
-                </div>
-              ))}
-            </div>
+                ))}
+              </div>
+            ) : p.meta?.length ? (
+              <dl className="mt-8 flex flex-wrap items-baseline gap-x-8 gap-y-2 border-y border-hair py-4 font-mono text-[12px]">
+                {p.meta.map((m) => (
+                  <div key={m.k} className="flex items-baseline gap-2">
+                    <dt className="text-slate">{m.k}</dt>
+                    <dd className="text-ink">{m.v}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null}
 
             <div className="mt-8 grid gap-x-10 gap-y-3 sm:grid-cols-2">
               {p.notes.map((n) => (
