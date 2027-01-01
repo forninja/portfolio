@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { site } from "@/content/site";
 import { Reveal } from "@/components/interactive/Reveal";
 
@@ -32,18 +31,6 @@ export function About() {
           ))}
         </dl>
       </div>
-
-      <Reveal className="mt-14">
-        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-hair sm:aspect-[2/1]">
-          <Image
-            src="/img/about-campus.jpg"
-            alt="Students gathered between sessions at a BINUS University campus event."
-            fill
-            sizes="(max-width: 768px) 100vw, 1168px"
-            className="object-cover"
-          />
-        </div>
-      </Reveal>
     </section>
   );
 }
