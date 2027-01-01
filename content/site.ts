@@ -20,7 +20,6 @@ export const site = {
     { value: 3, label: "Band titles in a row", suffix: "×" },
   ],
   about: {
-    lede: "I like the part of a problem where messy input becomes something a person can act on, whether that is a pivot table, a mood check-in screen or a checkout flow.",
     body: [
       "Hi! I'm an Information Systems student at BINUS University, specializing in business intelligence, with working knowledge of Python, MySQL, Excel, Power BI and Figma.",
       "My projects usually start with user research and end in a chart or a screen. Outside class I lead a music community at Alam Sutera, guide first-year students, and run when I need to think.",
