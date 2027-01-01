@@ -9,8 +9,11 @@ export const timeline: TimelineItem[] = [
   {
     when: "Oct 2026",
     role: "Speaker, community service programme",
-    org: "Bersama Dalam Musik, Jakarta",
-    points: ["Spoke to programme participants about starting and sustaining a music community."],
+    org: "Bersama Dalam Musik — Pengabdian Kepada Masyarakat, Jakarta",
+    points: [
+      "Taught basic music theory and rhythm to children at SD Panunggangan 10.",
+      "Delegated work across the division, including preparing the material to teach.",
+    ],
   },
   {
     when: "Aug 2026",
