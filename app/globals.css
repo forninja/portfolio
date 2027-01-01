@@ -118,9 +118,22 @@
   mask-image: linear-gradient(180deg, #000 0, #000 70%, transparent);
 }
 
+/* Anchor targets clear the sticky h-18 header instead of sliding under it. */
+html {
+  scroll-padding-top: 5.5rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  /* Reveal renders through motion on the server, which emits an inline
+     `opacity: 0`. Under reduced motion the client swaps in a plain element
+     with no style prop, so React never clears that inline style and the
+     content stays invisible. Force it visible. */
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
   }
   a,
   button,

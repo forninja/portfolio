@@ -17,11 +17,20 @@ export function Reveal({ children, delay = 0, y = 18, className, as = "div" }: R
 
   if (reduce) {
     const Tag = as;
-    return <Tag className={className}>{children}</Tag>;
+    // The server renders the motion branch, which emits an inline
+    // `opacity: 0` style. This branch has no style prop, so React never
+    // clears it — globals.css forces [data-reveal] visible under
+    // prefers-reduced-motion to cover that.
+    return (
+      <Tag data-reveal className={className}>
+        {children}
+      </Tag>
+    );
   }
 
   return (
     <MotionTag
+      data-reveal
       className={className}
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
